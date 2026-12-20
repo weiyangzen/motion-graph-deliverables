@@ -10,8 +10,8 @@
 
 | Preview Asset | Coverage | Direct Stream / Watch | Release 1080p Master |
 | :--- | :--- | :--- | :--- |
-| **All-6-Category Flagship Showreel (~67s)** | All **17 style clusters** across all 6 engineering formats (with 48kHz audio) | [Watch 720p MP4 (29.3 MB)](https://raw.githubusercontent.com/weiyangzen/motion-graph-deliverables/main/preview/showreel_all6_720p.mp4) | [Download 1080p BT.709 (99.2 MB)](https://github.com/weiyangzen/motion-graph-deliverables/releases/download/t3-demos-v1/ClawHunt_MG_Showreel_All6Categories_1080p.mp4) |
-| **After Effects Dedicated Showreel (~48s)** | All **20 native `.aep` pairs** (`CAT02-G01`–`G04`, with 48kHz audio) | [Watch 720p MP4 (12.3 MB)](https://raw.githubusercontent.com/weiyangzen/motion-graph-deliverables/main/preview/showreel_ae20_720p.mp4) | [Download 1080p BT.709 (35.5 MB)](https://github.com/weiyangzen/motion-graph-deliverables/releases/download/t3-demos-v1/ClawHunt_MG_Showreel_CAT02_AE_20pairs_1080p.mp4) |
+| **All-6-Category Flagship Showreel (~67s)** | All **17 style clusters** across all 6 engineering formats (with 48kHz audio) | [Watch 720p MP4 (29.5 MB)](https://raw.githubusercontent.com/weiyangzen/motion-graph-deliverables/main/preview/showreel_all6_720p.mp4) | [Download 1080p BT.709 (110.5 MB)](https://github.com/weiyangzen/motion-graph-deliverables/releases/download/t3-demos-v1/ClawHunt_MG_Showreel_All6Categories_1080p.mp4) |
+| **After Effects Dedicated Showreel (~48s)** | All **20 native `.aep` pairs** (`CAT02-G01`–`G04`, with 48kHz audio) | [Watch 720p MP4 (12.0 MB)](https://raw.githubusercontent.com/weiyangzen/motion-graph-deliverables/main/preview/showreel_ae20_720p.mp4) | [Download 1080p BT.709 (35.2 MB)](https://github.com/weiyangzen/motion-graph-deliverables/releases/download/t3-demos-v1/ClawHunt_MG_Showreel_CAT02_AE_20pairs_1080p.mp4) |
 | **Full 85-Pair Metadata Index** | Complete UTF-8 JSONL records for all 85 pairs | [`meta/all_85_samples_index.jsonl`](meta/all_85_samples_index.jsonl) | [Release `t3-demos-v1` (All 17 ZIPs)](https://github.com/weiyangzen/motion-graph-deliverables/releases/tag/t3-demos-v1) |
 
 ![All 6 Categories 12-Shot Flagship Mosaic](preview/hero_all6_mosaic.jpg)
@@ -70,7 +70,7 @@
 
 > Dedicated preview for Order `#5227` and all 100 AE batches (`15,000` pairs): **20 complete native `.aep` projects** across 4 distinct style clusters (`CAT02-G01`–`G04`), rendered directly in Adobe After Effects 2027 (`27.0.1 macOS`) with **zero paid third-party plugins, zero missing footage, zero local absolute paths**, and full `1920×1080@30fps BT.709` + 48kHz stereo audio. Default demo typography uses system `Helvetica Neue`; contract production supports target lower-version AE downgrade and open-source font bundling on request.
 
-- **Watch All 20 Native `.aep` Pairs in 48s**: [720p Fast Stream (12.3 MB)](https://raw.githubusercontent.com/weiyangzen/motion-graph-deliverables/main/preview/showreel_ae20_720p.mp4) · [1080p BT.709 Master (35.5 MB)](https://github.com/weiyangzen/motion-graph-deliverables/releases/download/t3-demos-v1/ClawHunt_MG_Showreel_CAT02_AE_20pairs_1080p.mp4)
+- **Watch All 20 Native `.aep` Pairs in 48s**: [720p Fast Stream (12.0 MB)](https://raw.githubusercontent.com/weiyangzen/motion-graph-deliverables/main/preview/showreel_ae20_720p.mp4) · [1080p BT.709 Master (35.2 MB)](https://github.com/weiyangzen/motion-graph-deliverables/releases/download/t3-demos-v1/ClawHunt_MG_Showreel_CAT02_AE_20pairs_1080p.mp4)
 
 ![After Effects All 20 Native AEP Pairs Wall](preview/hero_ae20_wall.jpg)
 
