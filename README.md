@@ -189,3 +189,7 @@ Each contact sheet shows all **5 complete pairs** in the cluster across 4 timest
 
 - **王威扬 (Weiyang Wang)** — Founder, **Zenkit PTE LTD** (Singapore multimodal audio/video AI company); M.S. Statistics / Machine Learning, University of Chicago; major shareholder of Beijing Baoxuele Music Culture Co., Ltd. (music production supplier for NetEase Games, Tencent Games, and Kuro Games).
 - **洪彰 (Zhang Hong)** — Lead Art Director, **Zenkit PTE LTD**; Stage & Set Design, Capilano University (Canada).
+
+## License
+
+**MIT + No Claude (`MITNC-1.0`, `LicenseRef-MITNC-1.0`)** — see [`LICENSE`](LICENSE). Excludes Anthropic, PBC, Claude, Claude Code, and associated crawlers/proxies.
